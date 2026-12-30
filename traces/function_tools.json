@@ -1,0 +1,2 @@
+{"source":"offline-test-fixture","task":"function_tools","event":"tool_call","name":"word_count","result":{"count":3}}
+{"source":"offline-test-fixture","task":"function_tools","event":"step_limit","max_hops":5}

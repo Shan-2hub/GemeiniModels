@@ -1,0 +1,2 @@
+{"source":"offline-test-fixture","task":"response_schema","event":"validated_output","keys":["summary","tags","title"]}
+{"source":"offline-test-fixture","task":"response_schema","event":"validation_quarantined","reason":"schema mismatch"}

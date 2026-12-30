@@ -1,0 +1,4 @@
+{"source":"offline-test-fixture","event":"timeout","attempt":1,"error":"simulated timeout"}
+{"source":"offline-test-fixture","event":"retry","attempt":1,"delay_seconds":0.5}
+{"source":"offline-test-fixture","event":"budget_rejected","estimated_tokens":25,"budget":1}
+{"source":"offline-test-fixture","event":"validation_quarantined","reason":"empty_or_missing_text"}
